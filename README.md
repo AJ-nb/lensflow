@@ -21,6 +21,10 @@
 - `packages/ui`: 网站和插件共享的生产工作台 UI
 - `integrations/eagle`: Eagle 批处理插件
 
+## 砚台 · Yantai
+
+砚台是面向设计师的独立浏览器扩展，维护源码位于 [products/yantai](products/yantai)。它有自己的项目目录、依赖锁文件和构建流程。砚台的历史问题与安装包仍在原有 [luck-power 仓库](https://github.com/AJ-nb/luck-power) 和 [版本下载页](https://github.com/AJ-nb/luck-power/releases)。
+
 ## Provider
 
 内置彼源预设 `https://api.biyuan.ai/v1`，并支持自定义 OpenAI-compatible 地址与 ComfyUI API-workflow JSON。Base URL 被视为完整前缀，不会自动追加 `/v1`。
