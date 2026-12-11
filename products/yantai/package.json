@@ -38,6 +38,6 @@
     "fake-indexeddb": "^6.2.5",
     "typescript": "^5.9.3",
     "vitest": "^4.1.10",
-    "wxt": "^0.21.3"
+    "wxt": "^0.21.5"
   }
 }
