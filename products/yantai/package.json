@@ -37,7 +37,7 @@
     "@wxt-dev/module-react": "^1.2.2",
     "fake-indexeddb": "^6.2.5",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.10",
+    "vitest": "^5.1.2",
     "wxt": "^0.21.3"
   }
 }
