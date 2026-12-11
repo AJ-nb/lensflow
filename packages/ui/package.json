@@ -18,11 +18,11 @@
     "@radix-ui/react-tabs": "^1.1.13",
     "lucide-react": "^1.31.0",
     "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@types/react": "^19.2.0",
-    "@types/react-dom": "^19.2.0",
+    "@types/react-dom": "^19.3.0",
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
